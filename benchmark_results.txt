@@ -1,0 +1,177 @@
+one_core results:
+Time rankings of ablations:
+seq        (average of 5) : 0.049
+Run 1: 0.0568
+Run 2: 0.0464
+Run 3: 0.0404
+Run 4: 0.0469
+Run 5: 0.0545
+Fastest 1: 0.0404
+Fastest 2: 0.0464
+Fastest 3: 0.0469
+Fastest 4: 0.0545
+Fastest 5: 0.0568
+
+noalign    (average of 5) : 0.116
+Run 1: 0.124
+Run 2: 0.111
+Run 3: 0.134
+Run 4: 0.117
+Run 5: 0.0926
+Fastest 1: 0.0926
+Fastest 2: 0.111
+Fastest 3: 0.117
+Fastest 4: 0.124
+Fastest 5: 0.134
+
+nocache    (average of 5) : 0.117
+Run 1: 0.0954
+Run 2: 0.111
+Run 3: 0.107
+Run 4: 0.117
+Run 5: 0.156
+Fastest 1: 0.0954
+Fastest 2: 0.107
+Fastest 3: 0.111
+Fastest 4: 0.117
+Fastest 5: 0.156
+
+full       (average of 5) : 0.14
+Run 1: 0.169
+Run 2: 0.161
+Run 3: 0.153
+Run 4: 0.111
+Run 5: 0.108
+Fastest 1: 0.108
+Fastest 2: 0.111
+Fastest 3: 0.153
+Fastest 4: 0.161
+Fastest 5: 0.169
+
+seqcst     (average of 5) : 0.347
+Run 1: 0.346
+Run 2: 0.324
+Run 3: 0.378
+Run 4: 0.297
+Run 5: 0.392
+Fastest 1: 0.297
+Fastest 2: 0.324
+Fastest 3: 0.346
+Fastest 4: 0.378
+Fastest 5: 0.392
+
+mutex      (average of 5) : 0.804
+Run 1: 0.999
+Run 2: 0.98
+Run 3: 0.622
+Run 4: 0.81
+Run 5: 0.612
+Fastest 1: 0.612
+Fastest 2: 0.622
+Fastest 3: 0.81
+Fastest 4: 0.98
+Fastest 5: 0.999
+
+lockcost   (average of 5) : 1
+Run 1: 1.09
+Run 2: 0.79
+Run 3: 1.01
+Run 4: 1
+Run 5: 1.1
+Fastest 1: 0.79
+Fastest 2: 1
+Fastest 3: 1.01
+Fastest 4: 1.09
+Fastest 5: 1.1
+
+two_core results:
+Time rankings of ablations:
+seq        (average of 5) : 0.0672
+Run 1: 0.104
+Run 2: 0.0593
+Run 3: 0.0618
+Run 4: 0.0584
+Run 5: 0.0525
+Fastest 1: 0.0525
+Fastest 2: 0.0584
+Fastest 3: 0.0593
+Fastest 4: 0.0618
+Fastest 5: 0.104
+
+full       (average of 5) : 0.0937
+Run 1: 0.087
+Run 2: 0.0933
+Run 3: 0.0897
+Run 4: 0.0842
+Run 5: 0.115
+Fastest 1: 0.0842
+Fastest 2: 0.087
+Fastest 3: 0.0897
+Fastest 4: 0.0933
+Fastest 5: 0.115
+
+nocache    (average of 5) : 0.162
+Run 1: 0.108
+Run 2: 0.116
+Run 3: 0.157
+Run 4: 0.197
+Run 5: 0.23
+Fastest 1: 0.108
+Fastest 2: 0.116
+Fastest 3: 0.157
+Fastest 4: 0.197
+Fastest 5: 0.23
+
+noalign    (average of 5) : 0.244
+Run 1: 0.308
+Run 2: 0.203
+Run 3: 0.217
+Run 4: 0.24
+Run 5: 0.254
+Fastest 1: 0.203
+Fastest 2: 0.217
+Fastest 3: 0.24
+Fastest 4: 0.254
+Fastest 5: 0.308
+
+mutex      (average of 5) : 1.25
+Run 1: 1.24
+Run 2: 1.27
+Run 3: 1.19
+Run 4: 1.29
+Run 5: 1.24
+Fastest 1: 1.19
+Fastest 2: 1.24
+Fastest 3: 1.24
+Fastest 4: 1.27
+Fastest 5: 1.29
+
+seqcst     (average of 5) : 1.35
+Run 1: 2.55
+Run 2: 0.972
+Run 3: 1.07
+Run 4: 1.04
+Run 5: 1.11
+Fastest 1: 0.972
+Fastest 2: 1.04
+Fastest 3: 1.07
+Fastest 4: 1.11
+Fastest 5: 2.55
+
+lockcost   (average of 5) : 1.41
+Run 1: 2
+Run 2: 1.27
+Run 3: 1.24
+Run 4: 1.34
+Run 5: 1.22
+Fastest 1: 1.22
+Fastest 2: 1.24
+Fastest 3: 1.27
+Fastest 4: 1.34
+Fastest 5: 2
+
+p50:   150 ns
+p90:   150 ns
+p99:   250 ns
+p99.9: 500 ns
+max time: 1617300 ns
